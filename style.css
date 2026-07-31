@@ -1,0 +1,134 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    background:linear-gradient(to bottom,#fffaf5,#fdeff4);
+    font-family:Georgia,serif;
+    min-height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+}
+
+.container,
+#giftPage,
+#letterPage,
+#flowerPage,
+#storyPage{
+    text-align:center;
+    width:100%;
+}
+
+h1{
+    font-size:60px;
+    color:#8B5E83;
+    margin-bottom:20px;
+}
+
+h2{
+    font-size:45px;
+    color:#8B5E83;
+    margin:40px 0;
+}
+
+p{
+    font-size:22px;
+    color:#666;
+    margin-bottom:30px;
+}
+
+button{
+    padding:18px 40px;
+    border:none;
+    border-radius:40px;
+    background:#d88ca4;
+    color:white;
+    font-size:20px;
+    cursor:pointer;
+    transition:.3s;
+}
+
+button:hover{
+    transform:scale(1.08);
+}
+
+.gift-container{
+    display:flex;
+    justify-content:center;
+    gap:50px;
+    flex-wrap:wrap;
+}
+
+.gift{
+    width:180px;
+    height:180px;
+    background:#d88ca4;
+    border-radius:20px;
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+    font-size:70px;
+    color:white;
+    cursor:pointer;
+    transition:.4s;
+}
+
+.gift:hover{
+    transform:translateY(-12px) scale(1.05);
+}
+
+.gift p{
+    margin-top:15px;
+    font-size:20px;
+    color:white;
+}
+
+.love-letter{
+    width:80%;
+    max-width:900px;
+    margin:40px auto;
+    background:#fff8e7;
+    padding:40px;
+    border-radius:20px;
+    font-family:'Dancing Script',cursive;
+    font-size:28px;
+    line-height:1.9;
+    color:#5a2a27;
+    box-shadow:0 15px 30px rgba(0,0,0,.15);
+    text-align:left;
+}
+
+/* Gift 2 */
+
+.flower-image{
+    width:320px;
+    border-radius:20px;
+    margin-top:30px;
+    box-shadow:0 15px 30px rgba(0,0,0,.2);
+}
+
+.flower-text{
+    margin-top:25px;
+    font-size:38px;
+    color:#d35d8b;
+    font-family:'Dancing Script',cursive;
+}
+
+/* Gift 3 */
+
+.story-book{
+    width:80%;
+    max-width:900px;
+    margin:auto;
+    background:white;
+    padding:40px;
+    border-radius:20px;
+    box-shadow:0 10px 25px rgba(0,0,0,.15);
+    text-align:left;
+    line-height:1.8;
+    font-size:22px;
+}
